@@ -9,6 +9,6 @@ Plain static site — a single `index.html`, no build step. Deployed on Vercel.
 2. Add `lovepreetsingh.in` under Project → Settings → Domains and set the A / CNAME records shown there at the registrar.
 
 ## To update
-- Photo: replace `lovepreet-singh.jpg` (square works best).
+- Photos: `lovepreet-singh.jpg`, `shuvam-sharma.jpg`, `manraj-singh-thukral.jpg` (square works best).
 - Emblem: replace `logo.png` (header) and `favicon.png` / `apple-touch-icon.png`.
 - Push to `main` — Vercel redeploys automatically.

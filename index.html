@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lovepreet Singh — President, Youth Congress, Ludhiana East</title>
-  <meta name="description" content="Lovepreet Singh, President of Punjab Youth Congress, Ludhiana East. Office at Banda Bahadar Nagar, Bahadurke Road, Ludhiana. Contact details and office address.">
+  <title>Lovepreet Singh (Shally) — President, Youth Congress, Ludhiana East</title>
+  <meta name="description" content="Lovepreet Singh (Shally), President of Punjab Youth Congress, Ludhiana East. Office at Banda Bahadar Nagar, Bahadurke Road, Ludhiana. Contact details and office address.">
   <link rel="canonical" href="https://lovepreetsingh.in/">
-  <meta property="og:title" content="Lovepreet Singh — President, Youth Congress, Ludhiana East">
+  <meta property="og:title" content="Lovepreet Singh (Shally) — President, Youth Congress, Ludhiana East">
   <meta property="og:description" content="Office address, phone and email for Lovepreet Singh, Punjab Youth Congress, Ludhiana East.">
   <meta property="og:url" content="https://lovepreetsingh.in/">
   <meta property="og:type" content="profile">
@@ -80,6 +80,7 @@
       font-size: clamp(2.75rem, 7vw, 5.25rem);
       line-height: .98; letter-spacing: -.02em; margin: 0 0 .5rem;
     }
+    .hero h1 .nick { font-weight: 400; font-style: italic; font-size: .55em; letter-spacing: 0; white-space: nowrap; }
     .hero .gurmukhi {
       font-family: "Noto Sans Gurmukhi", sans-serif; font-weight: 500;
       font-size: clamp(1.5rem, 3.5vw, 2.25rem); color: var(--saffron);
@@ -117,11 +118,23 @@
     .two-col { display: grid; grid-template-columns: 1fr 1.6fr; gap: 2.5rem; }
     .two-col p { max-width: 62ch; margin: 0 0 1rem; }
 
-    .org-list { margin: 0; padding: 0; list-style: none; }
-    .org-list li { padding: .9rem 0; border-bottom: 1px solid var(--rule); }
-    .org-list li:first-child { border-top: 1px solid var(--rule); }
-    .org-list .who { font-weight: 600; display: block; }
-    .org-list .what { color: var(--ink-soft); }
+    /* leadership */
+    .people { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin: 0; padding: 0; list-style: none; }
+    .person { display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+    .person dd a { overflow-wrap: anywhere; }
+    .person .photo {
+      width: 120px; aspect-ratio: 1 / 1; margin: 0; overflow: hidden;
+      background: var(--sand); border: 1px solid var(--rule);
+      border-top: 4px solid var(--saffron); border-bottom: 4px solid var(--green);
+    }
+    .person .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .person h3 { font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 1.375rem; line-height: 1.15; margin: 0 0 .25rem; }
+    .person .title { color: var(--ink-soft); margin: 0 0 .75rem; }
+    .person dl { margin: 0; font-size: .9375rem; }
+    .person dt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .person dd { margin: 0 0 .25rem; }
+    .person address { font-style: normal; }
+    .people-note { color: var(--ink-soft); font-size: .9375rem; max-width: 62ch; margin: 2rem 0 0; }
 
     /* contact */
     .contact { background: var(--sand); border-top: 1px solid var(--rule); }
@@ -139,7 +152,9 @@
       header.top { flex-direction: column; align-items: flex-start; }
       .hero { grid-template-columns: 1fr; gap: 2rem; padding: 2.5rem 0 3rem; }
       .portrait { justify-self: start; max-width: 300px; order: -1; }
-      .two-col, .contact .grid { grid-template-columns: 1fr; }
+      .two-col, .contact .grid, .people { grid-template-columns: 1fr; }
+      .person { grid-template-columns: 96px minmax(0, 1fr); gap: 1rem; }
+      .person .photo { width: 96px; }
       .org img { height: 44px; }
     }
   </style>
@@ -156,7 +171,7 @@
       <nav aria-label="Page sections">
         <ul>
           <li><a href="#about">About</a></li>
-          <li><a href="#organisation">Organisation</a></li>
+          <li><a href="#organisation">Leadership</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
@@ -165,8 +180,8 @@
     <main>
       <div class="hero">
         <div>
-          <h1>Lovepreet Singh</h1>
-          <p class="gurmukhi" lang="pa">ਲਵਪ੍ਰੀਤ ਸਿੰਘ</p>
+          <h1>Lovepreet Singh <span class="nick">(Shally)</span></h1>
+          <p class="gurmukhi" lang="pa">ਲਵਪ੍ਰੀਤ ਸਿੰਘ (ਸ਼ੈਲੀ)</p>
           <p class="role">President, Youth Congress, Ludhiana East</p>
           <p class="org-name">Punjab Youth Congress · Ludhiana, Punjab</p>
           <div class="actions">
@@ -187,30 +202,38 @@
         <div class="two-col">
           <h2>About</h2>
           <div>
-            <p>Lovepreet Singh is the President of the Punjab Youth Congress for the Ludhiana East constituency, leading the youth wing's organisation and its workers across the area.</p>
+            <p>Lovepreet Singh, known as Shally, is the President of the Punjab Youth Congress for the Ludhiana East constituency, leading the youth wing's organisation and its workers across the area.</p>
             <p>The Ludhiana East unit is based at Banda Bahadar Nagar on Bahadurke Road, Ludhiana. Party workers, residents and organisations can reach the office directly using the contact details below.</p>
           </div>
         </div>
       </section>
 
       <section id="organisation">
-        <div class="two-col">
-          <h2>Organisation</h2>
-          <ul class="org-list">
-            <li>
-              <span class="who">Lovepreet Singh</span>
-              <span class="what">President, Youth Congress, Ludhiana East</span>
-            </li>
-            <li>
-              <span class="who">Manraj Singh Thukral</span>
-              <span class="what">District President, Youth Congress, Ludhiana (Urban)</span>
-            </li>
-            <li>
-              <span class="who">Punjab Youth Congress, Ludhiana East</span>
-              <span class="what">Youth wing of the Indian National Congress for the Ludhiana East constituency</span>
-            </li>
-          </ul>
-        </div>
+        <h2>Leadership</h2>
+        <ul class="people">
+          <li class="person">
+            <figure class="photo"><img src="shuvam-sharma.jpg" alt="Shuvam Sharma" width="448" height="448"></figure>
+            <div>
+              <h3>Shuvam Sharma (Shubi)</h3>
+              <p class="title">President, Youth Congress, Punjab</p>
+              <dl>
+                <dt>From</dt><dd>Dhuri, Punjab</dd>
+              </dl>
+            </div>
+          </li>
+          <li class="person">
+            <figure class="photo"><img src="manraj-singh-thukral.jpg" alt="Manraj Singh Thukral" width="640" height="640"></figure>
+            <div>
+              <h3>Manraj Singh Thukral</h3>
+              <p class="title">District President, Youth Congress, Ludhiana (Urban)</p>
+              <dl>
+                <dt>Phone</dt><dd><a href="tel:+919780000865">+91 97800 00865</a></dd>
+                <dt>Office</dt><dd><address>2375, Janta Nagar, Street No. 12, Gill Road, Ludhiana</address></dd>
+              </dl>
+            </div>
+          </li>
+        </ul>
+        <p class="people-note">Punjab Youth Congress, Ludhiana East is the youth wing of the Indian National Congress for the Ludhiana East constituency, working under the Ludhiana (Urban) district unit and the Punjab Youth Congress.</p>
       </section>
     </main>
   </div>
@@ -236,7 +259,7 @@
               Banda Bahadar Nagar, Bahadurke Road,<br>
               Ludhiana, Punjab – 141008
             </address>
-            <a class="map" href="https://www.google.com/maps/search/?api=1&query=Banda+Bahadar+Nagar%2C+Bahadurke+Road%2C+Ludhiana+141008" rel="noopener">Open in Google Maps</a>
+            <a class="map" href="https://maps.app.goo.gl/tczwRJVStq3jmARSA" target="_blank" rel="noopener">Open in Google Maps</a>
           </dd>
         </div>
       </dl>
@@ -245,7 +268,7 @@
 
   <footer>
     <div class="wrap">
-      <span>© <span id="year">2026</span> Lovepreet Singh · Punjab Youth Congress, Ludhiana East</span>
+      <span>© <span id="year">2026</span> Lovepreet Singh (Shally) · Punjab Youth Congress, Ludhiana East</span>
       <span>Jai Hind</span>
     </div>
   </footer>
